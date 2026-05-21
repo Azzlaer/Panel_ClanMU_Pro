@@ -2,6 +2,13 @@
 
 Proyecto PHP + JavaScript para crear un portal estilo MU Online Season 6 Episodio 3 conectado a la API DOOM.
 
+## IMAGENES DEL PROYECTO
+![Captura 0](https://github.com/Azzlaer/Panel_ClanMU_Pro/blob/main/CAPTURAS/1.png)
+![Captura 1](https://github.com/Azzlaer/Panel_ClanMU_Pro/blob/main/CAPTURAS/2.png)
+![Captura 2](https://github.com/Azzlaer/Panel_ClanMU_Pro/blob/main/CAPTURAS/3.png)
+![Captura 3](https://github.com/Azzlaer/Panel_ClanMU_Pro/blob/main/CAPTURAS/4.png)
+![Captura 4](https://github.com/Azzlaer/Panel_ClanMU_Pro/blob/main/CAPTURAS/5.png)
+
 ## Estructura
 
 ```txt
