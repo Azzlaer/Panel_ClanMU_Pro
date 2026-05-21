@@ -5,7 +5,7 @@
  */
 
 return array (
-  'api_url' => 'https://s6.jewelmu.com/api/doom.php?token=DOOM_TOKEN_2016_43252',
+  'api_url' => 'PAGINA WEB DE LA API',
   'cache_file' => 'D:\\xampp\\htdocs\\test/doom_cache.json',
   'cache_seconds' => 20,
   'site' => 
