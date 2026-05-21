@@ -1,0 +1,2 @@
+Coloca aquí la imagen real: elf.png
+Ruta esperada: ./class/elf.png

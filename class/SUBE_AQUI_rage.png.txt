@@ -1,0 +1,2 @@
+Coloca aquí la imagen real: rage.png
+Ruta esperada: ./class/rage.png

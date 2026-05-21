@@ -1,0 +1,2 @@
+Coloca aquí la imagen real: magicgladiator.png
+Ruta esperada: ./class/magicgladiator.png

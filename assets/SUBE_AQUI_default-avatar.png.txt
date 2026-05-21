@@ -1,0 +1,1 @@
+Coloca aquí un avatar por defecto llamado default-avatar.png o cambia la ruta en config.php.

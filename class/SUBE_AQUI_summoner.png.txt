@@ -1,0 +1,2 @@
+Coloca aquí la imagen real: summoner.png
+Ruta esperada: ./class/summoner.png
